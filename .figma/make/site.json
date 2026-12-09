@@ -1,0 +1,10 @@
+{
+  "description": "Ajuda coordenadores do ensino médio a gerir turnos, turmas, alunos, ocorrências e medidas, com acesso por perfil e histórico individual.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
